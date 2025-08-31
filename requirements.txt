@@ -1,0 +1,9 @@
+langchain
+langgraph
+python-dotenv
+langchain-openai
+streamlit
+watchdog
+PyPDF2
+langchain-community
+uuid
